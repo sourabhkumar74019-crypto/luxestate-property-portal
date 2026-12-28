@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa Verde Homes</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<header>
+  <a class="logo" href="#top">❧ Casa Verde</a>
+  <button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav id="nav"><a href="#listings" data-type="All">Homes</a><a href="#listings" data-type="Villa">Villas</a><a href="#listings" data-type="Plot">Plots</a><a href="#areas">Neighbourhoods</a><a href="#emi">EMI</a><a class="btn" href="#contact">Talk to Us →</a></nav>
+</header>
+<main id="top">
+<section class="hero">
+  <div>
+    <p class="eyebrow">Find your place</p>
+    <h1>Homes Full of Light,<br>Made for <em>Living</em></h1>
+    <p>Carefully chosen homes, villas and plots in calm neighbourhoods.</p>
+    <form id="search" class="search"><input id="q" type="search" placeholder="Search by place, type or name" aria-label="Search"><button aria-label="Search">→</button></form>
+  </div>
+  <img class="arch" src="images/hero.jpg" alt="Stone manor with a cypress-lined drive">
+  <p class="side">Good homes.<br>Honest advice.<br>Easy visits.</p>
+</section>
+<section id="listings">
+  <div class="filters"></div>
+  <p id="count" aria-live="polite"></p>
+  <div id="cards" class="cards"></div>
+</section>
+<section id="areas">
+  <p class="eyebrow">Choose your surroundings</p>
+  <h2>Explore Neighbourhoods</h2>
+  <div class="areas"><button data-area="Seaside">≈<span>Seaside Living</span></button><button data-area="Old Town">⌂<span>Old Town Charm</span></button><button data-area="Green Hills">♧<span>Green Hills</span></button></div>
+</section>
+<section id="emi">
+  <h2>EMI calculator</h2>
+  <label>Loan amount (₹)<input id="p" type="number" value="5000000" min="100000" step="100000"></label>
+  <label>Interest (% per year)<input id="r" type="number" value="8.5" min="1" step="0.1"></label>
+  <label>Years<input id="y" type="number" value="20" min="1" max="30"></label>
+  <p id="result" aria-live="polite"></p>
+  <small>Estimate only. Your bank’s rate and charges may differ.</small>
+</section>
+<section id="contact">
+  <h2>Plan a site visit</h2>
+  <form id="visit"><input name="name" placeholder="Your name" aria-label="Name" required><input name="phone" type="tel" placeholder="Mobile number" aria-label="Mobile number" required pattern="[0-9+ ]{10,15}"><input name="property" placeholder="Property you like" aria-label="Property"><button class="btn">Send on WhatsApp</button></form>
+</section>
+</main>
+<footer>❧ Casa Verde Homes · Sample listings for demo</footer>
+<dialog id="detail"><img alt=""><h3></h3><p></p><a class="btn" href="#contact">Book a visit</a> <button class="close">Close</button></dialog>
+<script src="script.js?v=2"></script>
+</body>
+</html>
